@@ -1,0 +1,34 @@
+<resources>
+    <string name="app_name">Gestor de Dades</string>
+    <string name="label_id">ID</string>
+    <string name="label_nombre">Nom</string>
+    <string name="label_apellido">Cognoms</string>
+    <string name="label_correo">Correu</string>
+    <string name="label_telefono">Telèfon</string>
+    <string name="hint_id">ID del contacte</string>
+    <string name="hint_nombre">Nom</string>
+    <string name="hint_apellido">Cognoms</string>
+    <string name="hint_correo">Correu electrònic</string>
+    <string name="hint_telefono">Número de telèfon</string>
+    <string name="btn_actualizar">Actualitzar</string>
+    <string name="btn_buscar">Cercar</string>
+    <string name="btn_insertar">Inserir</string>
+    <string name="btn_eliminar">Eliminar</string>
+    <string name="btn_busqueda_avanzada">Cerca avançada</string>
+    <string name="btn_anterior">Anterior</string>
+    <string name="btn_siguiente">Següent</string>
+    <string name="btn_borrar">Esborrar</string>
+    <string name="btn_salir">Sortir</string>
+    <string name="msg_rellena">Omple tots els camps</string>
+    <string name="msg_guardado">S\'ha guardat el registre amb clau: %1$s</string>
+    <string name="msg_error_guardar">No s\'ha pogut guardar el registre amb clau: %1$s (ID repetit?)</string>
+    <string name="msg_eliminado">S\'ha eliminat el registre amb clau: %1$s</string>
+    <string name="msg_actualizado">S\'ha actualitzat el registre amb clau: %1$s</string>
+    <string name="msg_encontrado">S\'ha trobat el registre amb clau: %1$s</string>
+    <string name="msg_no_encontrado">No s\'ha trobat el registre amb clau: %1$s</string>
+    <string name="msg_encontrados">%1$d registres trobats</string>
+    <string name="msg_sin_coincidencias">No s\'ha trobat cap registre amb aquest cognom</string>
+    <string name="msg_primero">Has arribat al primer</string>
+    <string name="msg_ultimo">Has arribat al darrer</string>
+    <string name="msg_busca_antes">Primer fes una cerca avançada</string>
+</resources>

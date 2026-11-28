@@ -1,0 +1,34 @@
+<resources>
+    <string name="app_name">Gestor de Datos</string>
+    <string name="label_id">ID</string>
+    <string name="label_nombre">Nombre</string>
+    <string name="label_apellido">Apellidos</string>
+    <string name="label_correo">Correo</string>
+    <string name="label_telefono">Teléfono</string>
+    <string name="hint_id">ID del contacto</string>
+    <string name="hint_nombre">Nombre</string>
+    <string name="hint_apellido">Apellidos</string>
+    <string name="hint_correo">Correo electrónico</string>
+    <string name="hint_telefono">Número de teléfono</string>
+    <string name="btn_actualizar">Actualizar</string>
+    <string name="btn_buscar">Buscar</string>
+    <string name="btn_insertar">Insertar</string>
+    <string name="btn_eliminar">Eliminar</string>
+    <string name="btn_busqueda_avanzada">Búsqueda avanzada</string>
+    <string name="btn_anterior">Anterior</string>
+    <string name="btn_siguiente">Siguiente</string>
+    <string name="btn_borrar">Borrar</string>
+    <string name="btn_salir">Salir</string>
+    <string name="msg_rellena">Rellena todos los campos</string>
+    <string name="msg_guardado">Se ha guardado el registro con clave: %1$s</string>
+    <string name="msg_error_guardar">No se ha podido guardar el registro con clave: %1$s (¿ID repetido?)</string>
+    <string name="msg_eliminado">Se ha eliminado el registro con clave: %1$s</string>
+    <string name="msg_actualizado">Se ha actualizado el registro con clave: %1$s</string>
+    <string name="msg_encontrado">Se ha encontrado el registro con clave: %1$s</string>
+    <string name="msg_no_encontrado">No se ha encontrado el registro con clave: %1$s</string>
+    <string name="msg_encontrados">%1$d registros encontrados</string>
+    <string name="msg_sin_coincidencias">No se ha encontrado ningún registro con ese apellido</string>
+    <string name="msg_primero">Has llegado al primero</string>
+    <string name="msg_ultimo">Has llegado al último</string>
+    <string name="msg_busca_antes">Primero haz una búsqueda avanzada</string>
+</resources>

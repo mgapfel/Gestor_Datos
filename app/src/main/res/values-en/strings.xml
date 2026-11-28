@@ -1,0 +1,34 @@
+<resources>
+    <string name="app_name">Data Manager</string>
+    <string name="label_id">ID</string>
+    <string name="label_nombre">Name</string>
+    <string name="label_apellido">Surname</string>
+    <string name="label_correo">Email</string>
+    <string name="label_telefono">Phone</string>
+    <string name="hint_id">Contact ID</string>
+    <string name="hint_nombre">Name</string>
+    <string name="hint_apellido">Surname</string>
+    <string name="hint_correo">Email address</string>
+    <string name="hint_telefono">Phone number</string>
+    <string name="btn_actualizar">Update</string>
+    <string name="btn_buscar">Search</string>
+    <string name="btn_insertar">Insert</string>
+    <string name="btn_eliminar">Delete</string>
+    <string name="btn_busqueda_avanzada">Advanced search</string>
+    <string name="btn_anterior">Previous</string>
+    <string name="btn_siguiente">Next</string>
+    <string name="btn_borrar">Clear</string>
+    <string name="btn_salir">Exit</string>
+    <string name="msg_rellena">Fill in all the fields</string>
+    <string name="msg_guardado">Record saved with key: %1$s</string>
+    <string name="msg_error_guardar">Could not save the record with key: %1$s (duplicate ID?)</string>
+    <string name="msg_eliminado">Record deleted with key: %1$s</string>
+    <string name="msg_actualizado">Record updated with key: %1$s</string>
+    <string name="msg_encontrado">Record found with key: %1$s</string>
+    <string name="msg_no_encontrado">No record found with key: %1$s</string>
+    <string name="msg_encontrados">%1$d records found</string>
+    <string name="msg_sin_coincidencias">No record found with that surname</string>
+    <string name="msg_primero">You reached the first one</string>
+    <string name="msg_ultimo">You reached the last one</string>
+    <string name="msg_busca_antes">Do an advanced search first</string>
+</resources>
